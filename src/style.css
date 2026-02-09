@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white font-bold py-3 px-6 rounded-2xl shadow-lg 
+           transform transition-all duration-200 hover:scale-105 hover:shadow-xl
+           active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-white font-bold py-3 px-6 rounded-2xl shadow-lg 
+           transform transition-all duration-200 hover:scale-105 hover:shadow-xl
+           active:scale-95;
+  }
+  
+  .card {
+    @apply bg-white rounded-3xl shadow-2xl p-6 transform transition-all duration-300;
+  }
+  
+  .word-card {
+    @apply bg-gradient-to-br from-yellow-100 to-orange-100 rounded-3xl p-8 shadow-xl
+           border-4 border-yellow-300 transform transition-all duration-300;
+  }
+}
